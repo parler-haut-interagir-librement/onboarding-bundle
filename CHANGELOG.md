@@ -1,8 +1,26 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/onboarding-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.2-alpha - 2026-12-08
+
+### Fixed
+
+- The start, update, end and dismissal moments of a progress are stored in UTC (`datetime_utc_immutable`) and read back
+  as the same instant: with `datetime_immutable` the wall time was kept and reread in the default timezone of PHP, so a
+  moment taken in UTC came back hours off wherever that timezone is not UTC. The column stays a `DATETIME`; rows written
+  before, by an application whose timezone is not UTC, hold its local time and are now read as UTC.
+
+### Changed
+
+- The development requirements accept `phil/privacy-bundle` 0.4, the minor version of its main branch and no earlier
+  one, so that the package installs on its own beside that bundle.
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
 
 ## 0.2.1-alpha - 2026-11-24
 
