@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7ce66d9e8955db6687fa3614bf978ee00c57b6fa6a42d726f9fa09179c068143 -->
+<!-- phil-dev source-sha256=c3e7b923968643fd6a097b961347e11906243bfec5e7d220bc7671bdc621bc57 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,22 @@
 Tous les changements notables de `phil/onboarding-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.4-alpha - 2026-12-16
+
+### Modifié
+
+- Les dépendances de développement acceptent `phil/settings-bundle` 0.3, la version mineure qu'ouvre sa branche
+  principale, en plus de la 0.2.
+- Les dépendances de développement prennent `phil/privacy-bundle` 0.6, la version mineure publiée le 2026-12-11, et
+  aucune plus ancienne.
+
+### Sécurité
+
+- Exige `symfony/http-foundation` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur
+  les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/http-foundation` `CVE-2026-149603`
+  (élevé), `CVE-2026-149628` (élevé), `CVE-2026-151726` (élevé), `CVE-2026-149601`, `CVE-2026-149602`,
+  `CVE-2026-149622`, `CVE-2026-151222` et `CVE-2026-150267`.
 
 ## 0.2.3-alpha - 2026-12-11
 
@@ -17,7 +33,6 @@ Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachang
 ## 0.2.2-alpha - 2026-12-08
 
 ### Sécurité
-
 
 ### Corrigé
 
