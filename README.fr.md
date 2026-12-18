@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=82444fff3d7e1fd836cd444cce1f4fee91989ae8fa299be0e90115511224f19e -->
+<!-- phil-dev source-sha256=87a9b3897a1785c2ad1b26cddd663adbf6c9ca5a6a73f12e146d6a73ca16fabb -->
 # phil/onboarding-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/onboarding-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/onboarding-bundle)
 
 **L'accueil d'un nouveau membre, pour Symfony : des étapes en ordre, une liste de contrôle et une visite guidée.**
 
@@ -57,7 +59,7 @@ stockages Doctrine et en mémoire. Il ne garde aucun état entre les requêtes e
 
 ```sh
 composer require phil/onboarding-bundle
-php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 ```yaml
@@ -84,8 +86,8 @@ $onboarding->progress($user->getUserIdentifier(), 'author')->percent();   // 50
 ## Prérequis
 
 PHP 8.5 ou plus récent avec `mbstring` ; Doctrine ORM 3.7 et DBAL 4.5 ; la configuration, l'injection de dépendances,
-HTTP Foundation et la protection CSRF de Symfony 8.2 ; les contrats de services de Symfony 3.6 ; l'horloge de PSR-20 et
-le répartiteur d'événements de PSR-14. Twig, Symfony Routing, Symfony UX Twig Component, le bundle Stimulus,
+HTTP Foundation et la protection CSRF de Symfony 8.2.2 ; les contrats de services de Symfony 3.6 ; l'horloge de PSR-20
+et le répartiteur d'événements de PSR-14. Twig, Symfony Routing, Symfony UX Twig Component, le bundle Stimulus,
 AssetMapper, Symfony Security, `phil/ux-bundle` et `phil/settings-bundle` sont facultatifs.
 
 ## Contribuer

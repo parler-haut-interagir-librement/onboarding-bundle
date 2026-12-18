@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c3e7b923968643fd6a097b961347e11906243bfec5e7d220bc7671bdc621bc57 -->
+<!-- phil-dev source-sha256=a33a122204e04aff153a66a056c8c1f0d7ba3455267cc4011ec56ceea14d8e69 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,27 @@
 Tous les changements notables de `phil/onboarding-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.5-alpha - 2026-12-18
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/ux-kit-bundle`, le nouveau nom de `phil/ux-kit`, que les suggestions
+  nomment aussi.
+
+### Corrigé
+
+- La visite guidée donne au traducteur les paramètres de sa progression, `%current%` et `%total%`, tels quels : le
+  contrôleur Stimulus les remplit à chaque étape, et Symfony Language Tools ne signale plus un message dont les
+  paramètres ne correspondent pas.
+
+### Sécurité
+
+- Refuse `symfony/routing` et `symfony/security-core` avant la 8.2.2 quand ils sont installés : le paquet s'en sert à
+  l'exécution quand l'application les a, et les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les
+  versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/routing` `CVE-2026-149619`,
+  `CVE-2026-149620` et `CVE-2026-149621` ; `symfony/security-core` `CVE-2026-149612`, `CVE-2026-151742` et
+  `CVE-2026-149627`.
 
 ## 0.2.4-alpha - 2026-12-16
 

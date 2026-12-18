@@ -1,5 +1,7 @@
 # phil/onboarding-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/onboarding-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/onboarding-bundle)
+
 **The welcome of a new member, for Symfony: steps in order, a checklist and a guided tour.**
 
 phil/onboarding-bundle walks a new member through the first things to do on a site. The application and its packages
@@ -54,7 +56,7 @@ between requests and is safe in a long-running worker.
 
 ```sh
 composer require phil/onboarding-bundle
-php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 ```yaml
@@ -80,7 +82,7 @@ $onboarding->progress($user->getUserIdentifier(), 'author')->percent();   // 50
 
 ## Requirements
 
-PHP 8.5 or later with `mbstring`; Doctrine ORM 3.7 and DBAL 4.5; Symfony 8.2's config, dependency injection, HTTP
+PHP 8.5 or later with `mbstring`; Doctrine ORM 3.7 and DBAL 4.5; Symfony 8.2.2's config, dependency injection, HTTP
 foundation and CSRF protection; Symfony's service contracts 3.6; PSR-20's clock and PSR-14's event dispatcher. Twig,
 Symfony Routing, Symfony UX Twig Component with the recipe `Button` of the kit, the Stimulus bundle, AssetMapper,
 Symfony Security and `phil/settings-bundle` are optional.
