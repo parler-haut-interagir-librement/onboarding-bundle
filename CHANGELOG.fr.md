@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a33a122204e04aff153a66a056c8c1f0d7ba3455267cc4011ec56ceea14d8e69 -->
+<!-- phil-dev source-sha256=d27ebf190e82056cf0ea2db05e9480470b88c82104fc98a23204b02ccb851d6e -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/onboarding-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.6-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/settings-bundle` 0.4, la version mineure publiée le 2026-12-18, et
+  aucune plus ancienne.
+- Les boutons de la liste et de la visite prennent la variante par défaut du nouveau `Button` de
+  `phil/ux-kit-bundle`, `primary`, qui n'écrit ni `data-variant` ni `data-size`.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.2.5-alpha - 2026-12-18
 
