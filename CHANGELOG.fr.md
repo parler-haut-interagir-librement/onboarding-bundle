@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d27ebf190e82056cf0ea2db05e9480470b88c82104fc98a23204b02ccb851d6e -->
+<!-- phil-dev source-sha256=d056f6e11d8cb96335e5876c00526c39907f034c6627af2c5b1a436805040409 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `phil/onboarding-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-26
+
+### Modifié
+
+- **Rupture.** Le bundle exige `phil/ux-kit-bundle` 0.11, dont le bundle est à enregistrer, et nomme les recettes par
+  son `phil_ux_kit()`. L'option `phil_onboarding.kit_subdirectory`, la classe `KitComponents` et
+  `phil_onboarding_kit()` disparaissent : écrivez `phil_ux_kit.components.subdirectory` à la place de l'option, et
+  `phil_ux_kit()` à la place de `phil_onboarding_kit()` dans un gabarit qui remplace l'un de ceux du bundle.
+- Les recettes qu'appellent les gabarits sont déclarées dans `composer.json` : le kit journalise celles que
+  l'application n'a pas installées, avec les commandes qui les installent.
+- Les dépendances de développement acceptent `phil/privacy-bundle` 0.7, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.6.
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
 
 ## 0.2.6-alpha - 2026-12-22
 
